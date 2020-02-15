@@ -15,5 +15,7 @@ Welcome to the jdsp wiki!
 * jdsp.swing
   * Line plot
   * Power Spectral Density
+  * Spectrogram
+  * Table
  
 # Desired Features
